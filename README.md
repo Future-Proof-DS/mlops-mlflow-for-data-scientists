@@ -2,7 +2,7 @@
 
 A small, runnable companion to **Part 3** of the
 [MLOps for Data Scientists](https://futureproofds.com/blog/mlops-for-data-scientists)
-series. You'll train a churn model, watch every run get logged to MLflow, register
+course. You'll train a churn model, watch every run get logged to MLflow, register
 model versions, and then promote and roll back a `@champion` without touching your
 prediction code. Budget about **15 minutes**.
 
@@ -12,7 +12,7 @@ prediction code. Budget about **15 minutes**.
 
 This project uses [uv](https://docs.astral.sh/uv/), the same tool as
 [Part 1](https://futureproofds.com/blog/mlops-for-data-scientists/1-notebooks-dont-ship)
-of this series. With `uv run`, you don't create or activate a virtual environment
+of this course. With `uv run`, you don't create or activate a virtual environment
 yourself: uv reads `pyproject.toml`, builds an isolated environment, installs
 dependencies, and caches it.
 
