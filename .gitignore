@@ -1,6 +1,5 @@
-# Virtual environments
+# Virtual environment (uv)
 .venv/
-venv/
 
 # Python
 __pycache__/
