@@ -4,7 +4,7 @@ A small, runnable companion to **Part 3** of the
 [MLOps for Data Scientists](https://futureproofds.com/blog/mlops-for-data-scientists)
 course. You'll train a churn model, watch every run get logged to MLflow, register
 model versions, and then promote and roll back a `@champion` without touching your
-prediction code. Budget about **15 minutes**.
+prediction code. Budget about **10 minutes**.
 
 ---
 
